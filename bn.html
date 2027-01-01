@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAMIR-XD — জুনায়েদ সামির টুলস</title>
+<meta name="description" content="ফেসবুক অ্যাড ম্যানেজার আর ক্রিয়েটরদের টুলস — SAMI BUSINESS, SAMI PROXY TOOL, SnapLoad + Media Studio, ভিডিও এডিটর। Desktop and terminal tools for Facebook ad managers and creators: SAMI BUSINESS, SAMI PROXY TOOL, SAMI SnapLoad + Media Studio, SAMI MEDIA TOOLKIT video editor. One-time lifetime licenses.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d14;--card:#141826;--line:#232a3d;--txt:#e8ebf4;--mut:#9aa3ba;--a1:#ff3d9a;--a2:#00d4ff;--a3:#8b5cf6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font:17px/1.7 "Hind Siliguri",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--a2);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:22px;letter-spacing:1px;background:linear-gradient(90deg,var(--a2),var(--a1),var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav a{color:var(--mut);margin-left:18px;font-size:15px}
+.hero{padding:72px 0 48px;text-align:center}
+.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.1;font-weight:900}
+.hero h1 span{background:linear-gradient(90deg,var(--a1),var(--a3),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:640px;margin:18px auto 0;font-size:18px}
+.badge{display:inline-block;margin-top:24px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;color:var(--mut);font-size:14px}
+.badge b{color:var(--txt)}
+.grid{display:grid;gap:28px;padding:20px 0 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr}
+.shots{background:#0b0f1a;display:flex;flex-direction:column;gap:10px;padding:14px}.shots a{display:block}.shots img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}.demo{width:100%;border-radius:10px;border:1px solid var(--line);background:#000;display:block}.lang{border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--txt)!important}.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.thumbs a{position:relative}.thumbs span{display:block;font-size:11px;color:var(--mut);text-align:center;margin-top:3px}.shots .cap{font-size:12px;color:var(--mut);text-align:center;margin-top:-4px}
+.card .body{padding:28px;display:flex;flex-direction:column}
+.card h2{font-size:24px;line-height:1.2}
+.tag{font-size:13px;color:var(--a2);font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin-bottom:8px}
+.card p{color:var(--mut);margin:12px 0}
+.card ul{list-style:none;margin:4px 0 18px}
+.card li{padding:4px 0 4px 24px;position:relative;color:#cfd5e6;font-size:15px}
+.card li:before{content:"✓";position:absolute;left:0;color:var(--a1);font-weight:900}
+.buy{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.price{font-size:30px;font-weight:900}.price small{font-size:14px;color:var(--mut);font-weight:500}
+.btn{background:linear-gradient(90deg,var(--a1),var(--a3));color:#fff;padding:13px 26px;border-radius:12px;font-weight:800;font-size:16px}
+.btn:hover{filter:brightness(1.1)}
+section.info{padding:40px 0;border-top:1px solid var(--line)}
+section.info h3{font-size:22px;margin-bottom:12px}
+section.info p,section.info li{color:var(--mut);margin-bottom:8px}
+section.info ul{padding-left:20px}
+.faq b{color:var(--txt)}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--mut);font-size:14px;text-align:center}
+footer .by{font-size:20px;font-weight:900;color:var(--txt);letter-spacing:2px;margin-bottom:8px}
+@media(max-width:820px){.card{grid-template-columns:1fr}nav a{margin:0 14px 0 0}}
+.wa{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:10px;background:#25d366;color:#fff;padding:12px 18px;border-radius:999px;font-weight:800;box-shadow:0 8px 30px rgba(37,211,102,.45)}
+.wa svg{width:24px;height:24px;fill:#fff}.wa:hover{filter:brightness(1.08)}
+.btn2{border:1px solid #25d366;color:#25d366;padding:12px 18px;border-radius:12px;font-weight:700;font-size:15px}
+@media(max-width:820px){.wa span{display:none}.wa{padding:14px}}
+@media(max-width:820px){.hero{padding:44px 0 28px}.hero p{font-size:17px}.card .body{padding:20px}.buy{flex-direction:column;align-items:stretch}.buy .price{text-align:center}.btn,.btn2{text-align:center;padding:15px}.grid{gap:20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">SAMIR-XD</div>
+  <nav><a href="#tools">টুলস</a><a href="#faq">প্রশ্ন</a><a href="#refund">রিফান্ড</a><a href="#contact">যোগাযোগ</a><a class="lang" href="index.html">English</a></nav>
+</div></header>
+
+<div class="hero wrap">
+  <h1>অ্যাড ম্যানেজার আর কনটেন্ট ক্রিয়েটরদের জন্য<br><span>শক্তিশালী টুলস</span></h1>
+  <p>নিজের ফেসবুক অ্যাড বিজনেসে প্রতিদিন যে টুলগুলো আমি নিজে বানিয়ে ব্যবহার করি। একবার টাকা দিন, সাথে সাথে সারাজীবনের লাইসেন্স কী পেয়ে যান।</p>
+  <div class="badge">কার্ডে কিনুন (<b>Creem</b> · Visa · Mastercard) অথবা <b>বিকাশে</b> WhatsApp করে</div>
+</div>
+
+<main class="wrap grid" id="tools">
+  <article class="card">
+    <div class="shots"><video class="demo" controls playsinline preload="none" poster="poster_business_bn.jpg"><source src="vid_business_bn.mp4" type="video/mp4"></video><div class="cap">▶ ১ মিনিটের ভিডিও — দেখুন কীভাবে কাজ করে</div><a href="f_business.jpg" target="_blank"><img src="f_business.jpg" alt="ভেতরের সব ফিচার — মেইল, এলিয়াস, অটোমেশন, মেটা (চাপ দিলে বড় হবে)" loading="lazy"></a><div class="cap">ভেতরের সব ফিচার — মেইল, এলিয়াস, অটোমেশন, মেটা (চাপ দিলে বড় হবে)</div><div class="thumbs"><a href="i_m13.jpg" target="_blank" title="সেটআপ: Client ID / Code লিংক"><img src="i_m13.jpg" alt="সেটআপ: Client ID / Code লিংক" loading="lazy"><span>সেটআপ: Client ID / Code লিংক</span></a></div></div>
+    <div class="body">
+      <div class="tag">কম্পিউটার (Windows) · মোবাইল (Termux)</div>
+      <h2>SAMI BUSINESS — মেইল + মেটা ম্যানেজার</h2>
+      <p>এক রঙিন মেনু থেকে পুরো এজেন্সি চালান: ডোমেইন মেইল আর ফেসবুক/মেটার সব কিছু একসাথে।</p>
+      <ul>
+        <li>Zoho ডোমেইন মেইল বানানো আর চালানো</li>
+        <li>ভেরিফিকেশন কোড পড়া আর সব ইনবক্সে খোঁজা</li>
+        <li>সব পেজ, বিজনেস ম্যানেজার আর অ্যাড অ্যাকাউন্ট এক জায়গায়</li>
+        <li>সব অ্যাকাউন্টের আজকের অ্যাড খরচ</li>
+        <li>অফিসিয়াল Zoho আর Meta API — টোকেন থাকে শুধু আপনার ডিভাইসে</li>
+      </ul>
+      <div class="buy"><div class="price">$15 <small>একবারই</small></div>
+      <a class="btn2" href="https://wa.me/8801918090729?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A7%87%20SAMI%20%E0%A6%9F%E0%A7%81%E0%A6%B2%20%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank">বিকাশে কিনুন (WhatsApp)</a>
+      <a class="btn" href="https://www.creem.io/product/prod_1z4CKyeQ9u0grIoAvQQZQv">কার্ডে কিনুন</a></div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="shots"><video class="demo" controls playsinline preload="none" poster="poster_proxy_bn.jpg"><source src="vid_proxy_bn.mp4" type="video/mp4"></video><div class="cap">▶ ১ মিনিটের ভিডিও — দেখুন কীভাবে কাজ করে</div><a href="f_proxy.jpg" target="_blank"><img src="f_proxy.jpg" alt="টুলের ভেতরে — সব ফিচার (চাপ দিলে বড় হবে)" loading="lazy"></a><div class="cap">টুলের ভেতরে — সব ফিচার (চাপ দিলে বড় হবে)</div><div class="thumbs"><a href="i_p8.jpg" target="_blank" title="প্রক্সি দিয়ে ব্রাউজার খোলা"><img src="i_p8.jpg" alt="প্রক্সি দিয়ে ব্রাউজার খোলা" loading="lazy"><span>প্রক্সি দিয়ে ব্রাউজার খোলা</span></a><a href="i_p4.jpg" target="_blank" title="প্রক্সি লাইভ চেক"><img src="i_p4.jpg" alt="প্রক্সি লাইভ চেক" loading="lazy"><span>প্রক্সি লাইভ চেক</span></a></div></div>
+    <div class="body">
+      <div class="tag">কম্পিউটার (Windows) · মোবাইল (Termux)</div>
+      <h2>SAMI PROXY TOOL — Webshare প্রক্সি ম্যানেজার</h2>
+      <p>ব্রাউজার না খুলেই কম্পিউটার আর মোবাইলে Webshare SOCKS5 প্রক্সি চালান।</p>
+      <ul>
+        <li>দেশ আর অবস্থাসহ সব প্রক্সির লিস্ট</li>
+        <li>লাইভ স্পিড আর কানেকশন চেক</li>
+        <li>ব্যবহারের জন্য রেডি প্রক্সি লাইন কপি</li>
+        <li>USB দিয়ে এক ক্লিকে পুরো ফোনে প্রক্সি চালু/বন্ধ</li>
+        <li>ফ্রি Webshare অ্যাকাউন্টেও চলে</li>
+      </ul>
+      <div class="buy"><div class="price">$9 <small>একবারই</small></div>
+      <a class="btn2" href="https://wa.me/8801918090729?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A7%87%20SAMI%20%E0%A6%9F%E0%A7%81%E0%A6%B2%20%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank">বিকাশে কিনুন (WhatsApp)</a>
+      <a class="btn" href="https://www.creem.io/product/prod_2TzmD6kcYbMWN4WdurnaTh">কার্ডে কিনুন</a></div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="shots"><video class="demo" controls playsinline preload="none" poster="poster_studio_bn.jpg"><source src="vid_studio_bn.mp4" type="video/mp4"></video><div class="cap">▶ ১ মিনিটের ভিডিও — দেখুন কীভাবে কাজ করে</div><a href="f_studio.jpg" target="_blank"><img src="f_studio.jpg" alt="SAMI Media Studio — ভেতরের সব ফিচার (চাপ দিলে বড় হবে)" loading="lazy"></a><div class="cap">SAMI Media Studio — ভেতরের সব ফিচার (চাপ দিলে বড় হবে)</div><div class="thumbs"><a href="i_st2b.jpg" target="_blank" title="মিডিয়া কনভার্টার — ভিডিও ছোট করা হলো"><img src="i_st2b.jpg" alt="মিডিয়া কনভার্টার — ভিডিও ছোট করা হলো" loading="lazy"><span>মিডিয়া কনভার্টার — ভিডিও ছোট করা হলো</span></a><a href="f_snap.jpg" target="_blank" title="SnapLoad — ডাউনলোড সেন্টার"><img src="f_snap.jpg" alt="SnapLoad — ডাউনলোড সেন্টার" loading="lazy"><span>SnapLoad — ডাউনলোড সেন্টার</span></a></div></div>
+    <div class="body">
+      <div class="tag">কম্পিউটার (Windows)</div>
+      <h2>SAMI SnapLoad + Media Studio</h2>
+      <p>এক প্যাকে দুইটা টুল: সহজ ডাউনলোডার আর পুরো মিডিয়া স্টুডিও।</p>
+      <ul>
+        <li>লিংক দিলেই ভিডিও বা অডিও ডাউনলোড — একসাথে অনেক লিংকও</li>
+        <li>YouTube, TikTok, SoundCloud সহ আরও অনেক কিছুর প্লেয়ার</li>
+        <li>লেখা থেকে ভয়েস আর ভয়েস চেঞ্জার</li>
+        <li>অডিও থেকে লেখা আর মিডিয়া কনভার্টার</li>
+        <li>ডাউনলোড হিস্ট্রি আর ফোল্ডার ম্যানেজার</li>
+      </ul>
+      <div class="buy"><div class="price">$9 <small>একবারই</small></div>
+      <a class="btn2" href="https://wa.me/8801918090729?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A7%87%20SAMI%20%E0%A6%9F%E0%A7%81%E0%A6%B2%20%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank">বিকাশে কিনুন (WhatsApp)</a>
+      <a class="btn" href="https://www.creem.io/product/prod_6VfDwCE2eoEhOD3HfAtfn7">কার্ডে কিনুন</a></div>
+    </div>
+  </article>
+  <article class="card">
+    <div class="shots"><video class="demo" controls playsinline preload="none" poster="poster_video_bn.jpg"><source src="vid_video_bn.mp4" type="video/mp4"></video><div class="cap">▶ ১ মিনিটের ভিডিও — দেখুন কীভাবে কাজ করে</div><a href="f_video.jpg" target="_blank"><img src="f_video.jpg" alt="ভিডিও এডিটর + ভয়েস স্টুডিও — ভেতরের সব ফিচার (চাপ দিলে বড় হবে)" loading="lazy"></a><div class="cap">ভিডিও এডিটর + ভয়েস স্টুডিও — ভেতরের সব ফিচার (চাপ দিলে বড় হবে)</div><div class="thumbs"><a href="i_v5b.jpg" target="_blank" title="ভিডিও সাইজ: YouTube / Reels / FB"><img src="i_v5b.jpg" alt="ভিডিও সাইজ: YouTube / Reels / FB" loading="lazy"><span>ভিডিও সাইজ: YouTube / Reels / FB</span></a><a href="i_v4b.jpg" target="_blank" title="ফিল্টার / রং"><img src="i_v4b.jpg" alt="ফিল্টার / রং" loading="lazy"><span>ফিল্টার / রং</span></a><a href="i_v3b.jpg" target="_blank" title="লোগো / লেখা বসানো"><img src="i_v3b.jpg" alt="লোগো / লেখা বসানো" loading="lazy"><span>লোগো / লেখা বসানো</span></a></div></div>
+    <div class="body">
+      <div class="tag">কম্পিউটার (Windows)</div>
+      <h2>SAMI MEDIA TOOLKIT — ভিডিও এডিটর + AI ভয়েস</h2>
+      <p>ভারী এডিটিং সফটওয়্যার ছাড়াই এক রঙিন মেনু থেকে Reels আর YouTube ভিডিও এডিট করুন।</p>
+      <ul>
+        <li>ভয়েসের সাথে ভিডিও অটো মিলিয়ে দেয়</li>
+        <li>অটো সাবটাইটেল (বাংলা আর ইংরেজি), ভিডিওতে লোগো আর লেখা</li>
+        <li>YouTube, Reels, Facebook, Instagram-এর সাইজে</li>
+        <li>কাটা, স্পিড, মিউট, ফিল্টার, ব্যাকগ্রাউন্ড মিউজিক</li>
+        <li>ছবি + ভয়েস = ভিডিও, MB ধরে ভিডিও ছোট করা</li>
+        <li>লেখা থেকে ভয়েস, ফ্রি ভয়েস ক্লোন, অডিও থেকে লেখা</li>
+      </ul>
+      <div class="buy"><div class="price">$9 <small>একবারই</small></div>
+      <a class="btn2" href="https://wa.me/8801918090729?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A7%87%20SAMI%20%E0%A6%9F%E0%A7%81%E0%A6%B2%20%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank">বিকাশে কিনুন (WhatsApp)</a>
+      <a class="btn" href="https://www.creem.io/product/prod_2N0cVGhER09yaf8asPpBYw">কার্ডে কিনুন</a></div>
+    </div>
+  </article>
+</main>
+
+<section class="info wrap faq" id="faq">
+  <h3>কীভাবে কিনবেন</h3>
+  <p><b>কার্ডে (Visa / Mastercard):</b> <b>কার্ডে কিনুন</b> বাটনে চাপ দিন, নিরাপদে Creem-এ পেমেন্ট করুন। সাথে সাথে ইমেইলে লাইসেন্স কী আর ডাউনলোডের নিয়ম পেয়ে যাবেন।</p>
+  <p><b>বিকাশে:</b> <b>বিকাশে কিনুন (WhatsApp)</b> বাটনে চাপ দিয়ে আমাকে মেসেজ দিন। টাকা পাঠানোর নম্বর আর দাম জানিয়ে দেব, পেমেন্টের পর লাইসেন্স কী পাঠিয়ে দেব।</p>
+  <p>টুল চালিয়ে একবার কী বসালেই হয়ে গেল — সারাজীবন আপনার।</p>
+  <h3 style="margin-top:24px">সাধারণ প্রশ্ন</h3>
+  <p><b>প্রতি মাসে টাকা দিতে হবে?</b> না। প্রতিটা টুল একবারই কিনতে হয়।</p>
+  <p><b>কোন কম্পিউটার/মোবাইলে চলবে?</b> Windows 10/11। SAMI BUSINESS আর SAMI PROXY TOOL মোবাইলেও (Termux) চলে।</p>
+  <p><b>আমার অ্যাকাউন্ট কি নিরাপদ?</b> টুলগুলো শুধু অফিসিয়াল API ব্যবহার করে। আপনার কী আর টোকেন থাকে শুধু আপনার ডিভাইসে, আমার কাছে আসে না।</p>
+  <p><b>সেটআপে সাহায্য পাব?</b> হ্যাঁ, WhatsApp-এ মেসেজ দিলেই ধাপে ধাপে দেখিয়ে দেব।</p>
+  <p><b>ডাউনলোডার দিয়ে যেকোনো ভিডিও নামানো যাবে?</b> শুধু নিজের বা অনুমতি আছে এমন ভিডিও নামাবেন, আর প্রতিটা সাইটের নিয়ম মেনে চলবেন।</p>
+</section>
+
+<section class="info wrap" id="refund">
+  <h3>রিফান্ড নীতি</h3>
+  <p>টুল আপনার কম্পিউটারে না চললে আর আমি ঠিক করে দিতে না পারলে, কেনার <b>১৪ দিনের</b> মধ্যে পুরো টাকা ফেরত নিতে পারবেন। অর্ডারের তথ্যসহ যোগাযোগ করুন।</p>
+</section>
+
+<section class="info wrap" id="terms">
+  <h3>শর্তাবলি</h3>
+  <p>প্রতিটা লাইসেন্স একজনের জন্য — শেয়ার, আবার বিক্রি বা অন্যকে দেওয়া যাবে না। এমন করলে লাইসেন্স বন্ধ হয়ে যেতে পারে। টুলের অপব্যবহার বা অন্য প্ল্যাটফর্মে নেওয়া কাজের দায় ব্যবহারকারীর।</p>
+  <h3 style="margin-top:20px" id="privacy">গোপনীয়তা</h3>
+  <p>কার্ডের পেমেন্ট Creem দেখে; আপনার কার্ডের তথ্য আমি কখনো দেখি না। লাইসেন্স দিতে আর সাপোর্ট দিতে শুধু নাম, ইমেইল আর অর্ডারের তথ্য পাই। টুলগুলো আপনার ব্যক্তিগত তথ্য নেয় না।</p>
+</section>
+
+<section class="info wrap" id="contact">
+  <h3>যোগাযোগ</h3>
+  <p>WhatsApp: <a href="https://wa.me/8801918090729">01918-090729</a> · ইমেইল: <a href="mailto:samijunaed@gmail.com">samijunaed@gmail.com</a></p>
+  <p>YouTube: <a href="https://youtube.com/@junaedsami9259">SAMIR-XD</a> · GitHub: <a href="https://github.com/SAMIR-XD">SAMIR-XD</a></p>
+</section>
+
+<footer>
+  <div class="by">CREATED BY JUNAED SAMI</div>
+  <div>© ২০২৭ SAMIR-XD · নারায়ণগঞ্জ, বাংলাদেশ</div>
+</footer>
+<a class="wa" href="https://wa.me/8801918090729?text=Hi%20SAMI%2C%20I%20want%20to%20know%20about%20your%20tools" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg><span>WhatsApp করুন</span></a>
+</body>
+</html>

@@ -23,7 +23,7 @@ nav a{color:var(--mut);margin-left:18px;font-size:15px}
 .badge b{color:var(--txt)}
 .grid{display:grid;gap:28px;padding:20px 0 60px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr}
-.shots{background:#0b0f1a;display:flex;flex-direction:column;gap:10px;padding:14px}.shots a{display:block}.shots img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.thumbs a{position:relative}.thumbs span{display:block;font-size:11px;color:var(--mut);text-align:center;margin-top:3px}.shots .cap{font-size:12px;color:var(--mut);text-align:center;margin-top:-4px}
+.shots{background:#0b0f1a;display:flex;flex-direction:column;gap:10px;padding:14px}.shots a{display:block}.shots img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}.demo{width:100%;border-radius:10px;border:1px solid var(--line);background:#000;display:block}.lang{border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--txt)!important}.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.thumbs a{position:relative}.thumbs span{display:block;font-size:11px;color:var(--mut);text-align:center;margin-top:3px}.shots .cap{font-size:12px;color:var(--mut);text-align:center;margin-top:-4px}
 .card .body{padding:28px;display:flex;flex-direction:column}
 .card h2{font-size:24px;line-height:1.2}
 .tag{font-size:13px;color:var(--a2);font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin-bottom:8px}
@@ -47,12 +47,13 @@ footer .by{font-size:20px;font-weight:900;color:var(--txt);letter-spacing:2px;ma
 .wa svg{width:24px;height:24px;fill:#fff}.wa:hover{filter:brightness(1.08)}
 .btn2{border:1px solid #25d366;color:#25d366;padding:12px 18px;border-radius:12px;font-weight:700;font-size:15px}
 @media(max-width:820px){.wa span{display:none}.wa{padding:14px}}
+@media(max-width:820px){.hero{padding:44px 0 28px}.card .body{padding:20px}.buy{flex-direction:column;align-items:stretch}.buy .price{text-align:center}.btn,.btn2{text-align:center;padding:15px}.grid{gap:20px}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <div class="logo">SAMIR-XD</div>
-  <nav><a href="#tools">Tools</a><a href="#faq">FAQ</a><a href="#refund">Refunds</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#tools">Tools</a><a href="#faq">FAQ</a><a href="#refund">Refunds</a><a href="#contact">Contact</a><a class="lang" href="bn.html">বাংলা</a></nav>
 </div></header>
 
 <div class="hero wrap">
@@ -63,7 +64,7 @@ footer .by{font-size:20px;font-weight:900;color:var(--txt);letter-spacing:2px;ma
 
 <main class="wrap grid" id="tools">
   <article class="card">
-    <div class="shots"><a href="f_business.jpg" target="_blank"><img src="f_business.jpg" alt="All features inside — Mail, Alias, Automation, Meta (tap to zoom)" loading="lazy"></a><div class="cap">All features inside — Mail, Alias, Automation, Meta (tap to zoom)</div><div class="thumbs"><a href="i_m13.jpg" target="_blank" title="Setup: Client ID / Code link"><img src="i_m13.jpg" alt="Setup: Client ID / Code link" loading="lazy"><span>Setup: Client ID / Code link</span></a></div></div>
+    <div class="shots"><video class="demo" controls playsinline preload="none" poster="poster_business_en.jpg"><source src="vid_business_en.mp4" type="video/mp4"></video><div class="cap">▶ 1-minute demo video</div><a href="f_business.jpg" target="_blank"><img src="f_business.jpg" alt="All features inside — Mail, Alias, Automation, Meta (tap to zoom)" loading="lazy"></a><div class="cap">All features inside — Mail, Alias, Automation, Meta (tap to zoom)</div><div class="thumbs"><a href="i_m13.jpg" target="_blank" title="Setup: Client ID / Code link"><img src="i_m13.jpg" alt="Setup: Client ID / Code link" loading="lazy"><span>Setup: Client ID / Code link</span></a></div></div>
     <div class="body">
       <div class="tag">Windows · Android (Termux)</div>
       <h2>SAMI BUSINESS — Mail + Meta Manager</h2>
@@ -82,7 +83,7 @@ footer .by{font-size:20px;font-weight:900;color:var(--txt);letter-spacing:2px;ma
   </article>
 
   <article class="card">
-    <div class="shots"><a href="f_proxy.jpg" target="_blank"><img src="f_proxy.jpg" alt="Inside the tool — every feature (tap to zoom)" loading="lazy"></a><div class="cap">Inside the tool — every feature (tap to zoom)</div><div class="thumbs"><a href="i_p8.jpg" target="_blank" title="Open browser through proxy"><img src="i_p8.jpg" alt="Open browser through proxy" loading="lazy"><span>Open browser through proxy</span></a><a href="i_p4.jpg" target="_blank" title="Proxy live check"><img src="i_p4.jpg" alt="Proxy live check" loading="lazy"><span>Proxy live check</span></a></div></div>
+    <div class="shots"><video class="demo" controls playsinline preload="none" poster="poster_proxy_en.jpg"><source src="vid_proxy_en.mp4" type="video/mp4"></video><div class="cap">▶ 1-minute demo video</div><a href="f_proxy.jpg" target="_blank"><img src="f_proxy.jpg" alt="Inside the tool — every feature (tap to zoom)" loading="lazy"></a><div class="cap">Inside the tool — every feature (tap to zoom)</div><div class="thumbs"><a href="i_p8.jpg" target="_blank" title="Open browser through proxy"><img src="i_p8.jpg" alt="Open browser through proxy" loading="lazy"><span>Open browser through proxy</span></a><a href="i_p4.jpg" target="_blank" title="Proxy live check"><img src="i_p4.jpg" alt="Proxy live check" loading="lazy"><span>Proxy live check</span></a></div></div>
     <div class="body">
       <div class="tag">Windows · Android (Termux)</div>
       <h2>SAMI PROXY TOOL — Webshare Proxy Manager</h2>
@@ -101,7 +102,7 @@ footer .by{font-size:20px;font-weight:900;color:var(--txt);letter-spacing:2px;ma
   </article>
 
   <article class="card">
-    <div class="shots"><a href="f_studio.jpg" target="_blank"><img src="f_studio.jpg" alt="SAMI Media Studio — all features inside (tap to zoom)" loading="lazy"></a><div class="cap">SAMI Media Studio — all features inside (tap to zoom)</div><div class="thumbs"><a href="i_st2b.jpg" target="_blank" title="Media Converter — video compressed"><img src="i_st2b.jpg" alt="Media Converter — video compressed" loading="lazy"><span>Media Converter — video compressed</span></a><a href="f_snap.jpg" target="_blank" title="SnapLoad — download center"><img src="f_snap.jpg" alt="SnapLoad — download center" loading="lazy"><span>SnapLoad — download center</span></a></div></div>
+    <div class="shots"><video class="demo" controls playsinline preload="none" poster="poster_studio_en.jpg"><source src="vid_studio_en.mp4" type="video/mp4"></video><div class="cap">▶ 1-minute demo video</div><a href="f_studio.jpg" target="_blank"><img src="f_studio.jpg" alt="SAMI Media Studio — all features inside (tap to zoom)" loading="lazy"></a><div class="cap">SAMI Media Studio — all features inside (tap to zoom)</div><div class="thumbs"><a href="i_st2b.jpg" target="_blank" title="Media Converter — video compressed"><img src="i_st2b.jpg" alt="Media Converter — video compressed" loading="lazy"><span>Media Converter — video compressed</span></a><a href="f_snap.jpg" target="_blank" title="SnapLoad — download center"><img src="f_snap.jpg" alt="SnapLoad — download center" loading="lazy"><span>SnapLoad — download center</span></a></div></div>
     <div class="body">
       <div class="tag">Windows</div>
       <h2>SAMI SnapLoad + Media Studio</h2>
@@ -119,7 +120,7 @@ footer .by{font-size:20px;font-weight:900;color:var(--txt);letter-spacing:2px;ma
     </div>
   </article>
   <article class="card">
-    <div class="shots"><a href="f_video.jpg" target="_blank"><img src="f_video.jpg" alt="Video Editor + Voice Studio — all features inside (tap to zoom)" loading="lazy"></a><div class="cap">Video Editor + Voice Studio — all features inside (tap to zoom)</div><div class="thumbs"><a href="i_v5b.jpg" target="_blank" title="Video size: YouTube / Reels / FB"><img src="i_v5b.jpg" alt="Video size: YouTube / Reels / FB" loading="lazy"><span>Video size: YouTube / Reels / FB</span></a><a href="i_v4b.jpg" target="_blank" title="Filters / colour"><img src="i_v4b.jpg" alt="Filters / colour" loading="lazy"><span>Filters / colour</span></a><a href="i_v3b.jpg" target="_blank" title="Add logo / text"><img src="i_v3b.jpg" alt="Add logo / text" loading="lazy"><span>Add logo / text</span></a></div></div>
+    <div class="shots"><video class="demo" controls playsinline preload="none" poster="poster_video_en.jpg"><source src="vid_video_en.mp4" type="video/mp4"></video><div class="cap">▶ 1-minute demo video</div><a href="f_video.jpg" target="_blank"><img src="f_video.jpg" alt="Video Editor + Voice Studio — all features inside (tap to zoom)" loading="lazy"></a><div class="cap">Video Editor + Voice Studio — all features inside (tap to zoom)</div><div class="thumbs"><a href="i_v5b.jpg" target="_blank" title="Video size: YouTube / Reels / FB"><img src="i_v5b.jpg" alt="Video size: YouTube / Reels / FB" loading="lazy"><span>Video size: YouTube / Reels / FB</span></a><a href="i_v4b.jpg" target="_blank" title="Filters / colour"><img src="i_v4b.jpg" alt="Filters / colour" loading="lazy"><span>Filters / colour</span></a><a href="i_v3b.jpg" target="_blank" title="Add logo / text"><img src="i_v3b.jpg" alt="Add logo / text" loading="lazy"><span>Add logo / text</span></a></div></div>
     <div class="body">
       <div class="tag">Windows</div>
       <h2>SAMI MEDIA TOOLKIT — Video Editor + AI Voice</h2>
